@@ -1,0 +1,55 @@
+# Build a Densely Connected Neural Network in PyTorch for Binary Classification
+
+## Overview
+
+This project demonstrates how to build a densely connected neural network in PyTorch for binary classification. The network takes input data with three features and produces a probability value between 0 and 1 using a Sigmoid activation function.
+
+The purpose of this assignment is to understand how fully connected neural networks are constructed and how a forward pass is performed in PyTorch.
+
+## Dataset
+
+Input Data (X):
+
+```python
+X = torch.tensor([
+    [1.0, 2.0, 3.0],
+    [4.0, 5.0, 6.0],
+    [7.0, 8.0, 9.0],
+    [2.0, 3.0, 4.0]
+])
+```
+
+Target Labels (y):
+
+```python
+y = torch.tensor([
+    [0.0],
+    [1.0],
+    [1.0],
+    [0.0]
+])
+```
+
+## Neural Network Architecture
+
+* Input Layer: 3 features
+* Hidden Layer 1: 8 neurons + LeakyReLU
+* Hidden Layer 2: 6 neurons + LeakyReLU
+* Hidden Layer 3: 4 neurons + LeakyReLU
+* Output Layer: 1 neuron + Sigmoid
+
+## Output
+
+The notebook performs a forward pass through the neural network and prints the prediction probabilities for each input sample.
+
+Since the model is not trained, the prediction values are generated using randomly initialized weights and therefore do not represent accurate classifications.
+
+## Tools Used
+
+* Python
+* PyTorch
+* Jupyter Notebook / Google Colab
+
+## Conclusion
+
+This project demonstrates the creation of a densely connected neural network for binary classification using PyTorch. The assignment focuses on defining the network architecture and generating prediction probabilities through a forward pass.
